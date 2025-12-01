@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Automation Made Easy - n8n</title>
+
+    <!-- Bootstrap core CSS -->
+    <link href="//netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom styles for this template -->
+    <link href="/css/starter-template.css" rel="stylesheet">
+    <link href="/css/tomorrow-night-bright.css" rel="stylesheet">
+  </head>
+
+  <body>
+
+    <div class="navbar navbar-inverse navbar-fixed-top">
+      <div class="container">
+        <div class="navbar-header">
+          <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+          </button>
+          <a class="navbar-brand" href="/">Jake Stevenson</a>
+        </div>
+        <div class="collapse navbar-collapse">
+          <ul class="nav navbar-nav">
+            <li class="active"><a href="/">Home</a></li>
+            <li><a href="/tools/">Tools</a></li>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/contact/">Contact</a></li>
+          </ul>
+        </div><!--/.nav-collapse -->
+      </div>
+    </div>
+
+    <div class="container">
+
+      <div class="starter-template">
+        <h1>Automation Made Easy - n8n</h1>
+        <p class="lead">My current favorite tool for personal workflow automation</p>
+      </div>
+
+      <div class="bs-example">
+        <p><a href="https://n8n.io">n8n</a> is a powerful workflow automation tool that I've been using to connect various services and automate repetitive tasks. It is like a self-hosted alternative to Zapier or Make.</p>
+<hr>
+<h2>Why n8n?</h2>
+<ul>
+<li><strong>Self-hosted</strong> — Your data stays on your own infrastructure</li>
+<li><strong>Open source</strong> — Free to use and customize</li>
+<li><strong>Visual workflow builder</strong> — Easy to create complex automations</li>
+<li><strong>Extensive integrations</strong> — Hundreds of built-in nodes for popular services</li>
+</ul>
+<p>It's &quot;low-code&quot;, meaning you can do an awful lot with just their workflow editor, but you can also include nodes that execute custom code in javascript or python.  I've found that to be easier for some data manipulation tasks, while keeping the larger process as a visual flow.</p>
+<p>Workflows are started by &quot;triggers&quot;, like a schedule, manual execution, or incoming webhook.  Then you can see how each node inside the workflow is executed, and the inputs and outputs at each step.  It makes for a pretty powerful way to build and debug complex automations.</p>
+<p>And of course, one of it's biggest draws is the &quot;AI nodes&quot; that let you integrate large language models directly into your workflows.  You can provide them with prompts, input data, tools, and even structured output expectations.</p>
+<p><a href="/img/n8n-screenshot.png"><img src="/img/n8n-screenshot-thumb.png" alt="n8n workflow example"></a></p>
+<hr>
+<h2>My Setup</h2>
+<p>I run n8n on a small home server using Docker. This gives me full control over my automations without relying on cloud services.  But it can be run on almost any machine with docker.  You could run it directly on your personal machine or even a Raspberry Pi.  And they offer professional cloud-hosted services if you need large-scale work.</p>
+<p>I've got a docker-compose file which runs n8n and a couple of hand-made custom applications that I only use for it's interactions.  I've mounted a couple of key folders from the host filesystem to allow it to interact with the files I need it to, but not let it run rampant across my whole server.</p>
+<p>Later on I might write more about some of the specific workflows I've built, showing how I've used n8n to help me consistently practice some good habits, and reduce time wasted.</p>
+<p>In the meantime, I encourage you to try it out youself!  <a href="https://docs.n8n.io/hosting/installation/server-setups/docker-compose/">[Their documentation has a great docker-compose quickstart to get you going.]</a></p>
+
+      </div>
+
+    </div><!-- /.container -->
+
+
+    <!-- Bootstrap core JavaScript
+    ================================================== -->
+    <!-- Placed at the end of the document so the pages load faster -->
+    <script src="//code.jquery.com/jquery-1.10.2.min.js"></script>
+    <script src="//netdna.bootstrapcdn.com/bootstrap/3.0.0/js/bootstrap.min.js"></script>
+  </body>
+</html>
