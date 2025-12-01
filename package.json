@@ -1,0 +1,24 @@
+{
+  "name": "jakestevenson.github.com",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "eleventy --serve",
+    "build": "eleventy"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JakeStevenson/jakestevenson.github.com.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/JakeStevenson/jakestevenson.github.com/issues"
+  },
+  "homepage": "https://github.com/JakeStevenson/jakestevenson.github.com#readme",
+  "description": "",
+  "dependencies": {
+    "@11ty/eleventy": "^3.1.2"
+  }
+}
