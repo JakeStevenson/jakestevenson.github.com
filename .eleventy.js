@@ -1,13 +1,12 @@
-module.exports = function (eleventyConfig) {
-  eleventyConfig.addPassthroughCopy("public");
+module.exports = function(eleventyConfig) {
+  eleventyConfig.addPassthroughCopy("css");
+  eleventyConfig.addPassthroughCopy("articles/**/*.{jpg,jpeg,png,gif}");
 
   return {
     dir: {
-      input: "src",
+      input: ".",
       includes: "_includes",
       output: "_site"
-    },
-    markdownTemplateEngine: "njk",
-    htmlTemplateEngine: "njk"
+    }
   };
 };
